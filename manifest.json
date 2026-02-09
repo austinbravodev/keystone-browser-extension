@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ext@cms.keystone.com"
+    }
+  },
+  "name": "Keystone JS Customizations",
+  "version": "1.1",
+  "description": "Customizes Keystone JS admin interface",
+  // "permissions": ["activeTab", "scripting"],
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["http://139.89.122.118/*"],
+      "css": ["style.css"],
+      "js": ["script.js"]
+    }
+    // {
+    //   "matches": [
+    //     "http://139.89.122.118/posts/*",
+    //     "http://139.89.122.118/topics/*",
+    //     "http://139.89.122.118/pages/*",
+    //     "http://139.89.122.118/journalists/*",
+    //     "http://139.89.122.118/shows/*",
+    //     "http://139.89.122.118/regions/*"
+    //   ],
+    //   "js": ["script.js"]
+    // }
+  ]
+}

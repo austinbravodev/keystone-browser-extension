@@ -1,0 +1,18 @@
+{
+  "name": "keystone-cms-browser-extension",
+  "version": "1.0.0",
+  "description": "Download this to your machine.",
+  "main": "script.js",
+  "scripts": {
+    "lint": "web-ext lint",
+    "build": "web-ext build --overwrite-dest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "prettier": "3.2.2",
+    "web-ext": "^7.10.0"
+  }
+}
